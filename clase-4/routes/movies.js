@@ -1,6 +1,10 @@
 import { Router } from 'express'
 
 import { MovieController } from '../controllers/movies.js'
+import { createRequire } from 'module';
+
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
 
 export const moviesRouter = Router()
 
